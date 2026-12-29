@@ -35,8 +35,6 @@
 
 ## 图表与报告
 
-![高意向流量分层](outputs/business_project/high_intent_tiers.png)
-
 ![预算策略对比](outputs/business_project/budget_policy_comparison.png)
 
 ![分数十分位成交率](outputs/business_project/score_deciles.png)
