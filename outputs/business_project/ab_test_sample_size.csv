@@ -1,0 +1,4 @@
+﻿baseline_rate,relative_mde,absolute_mde,sample_per_arm,total_two_arms,alpha,power
+0.04824,0.05,0.002412,123885,247770,0.05,0.8
+0.04824,0.1,0.004824,30972,61944,0.05,0.8
+0.04824,0.2,0.009648,7743,15486,0.05,0.8
