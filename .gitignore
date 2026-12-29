@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.log
+data/*.txt
+data/*.zip
+outputs/business_project/walk_forward_data.pkl
+outputs/business_project/search_ad_decision.db
